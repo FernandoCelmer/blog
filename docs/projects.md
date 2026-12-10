@@ -1,9 +1,11 @@
 <div class="projects-layout">
 
 <nav class="projects-nav" id="projects-nav">
-  <a class="projects-nav-item active" data-org="all">All <span class="projects-nav-count">45</span></a>
+  <a class="projects-nav-item active" data-org="all">All <span class="projects-nav-count">56</span></a>
   <a class="projects-nav-item" data-org="personal">Personal <span class="projects-nav-count">14</span></a>
-  <a class="projects-nav-item" data-org="dotflow">Dotflow <span class="projects-nav-count">9</span></a>
+  <a class="projects-nav-item" data-org="dotflow">Dotflow <span class="projects-nav-count">8</span></a>
+  <a class="projects-nav-item" data-org="stackin">Stackin <span class="projects-nav-count">7</span></a>
+  <a class="projects-nav-item" data-org="actionplatform">Action Platform <span class="projects-nav-count">5</span></a>
   <a class="projects-nav-item" data-org="owline">Owline <span class="projects-nav-count">1</span></a>
   <a class="projects-nav-item" data-org="linuxprofile">LinuxProfile <span class="projects-nav-count">6</span></a>
   <a class="projects-nav-item" data-org="upyexplorer">UpyExplorer <span class="projects-nav-count">6</span></a>
@@ -36,8 +38,21 @@
 <a class="projects-row" data-org="dotflow" href="https://github.com/dotflow-io/templates" target="_blank" rel="noopener"><span class="projects-row-name">templates</span><span class="projects-row-desc">Default project template for dotflow init</span></a>
 <a class="projects-row" data-org="dotflow" href="https://github.com/dotflow-io/notification-api" target="_blank" rel="noopener"><span class="projects-row-name">notification-api</span><span class="projects-row-desc">Notification API</span></a>
 <a class="projects-row" data-org="dotflow" href="https://github.com/dotflow-io/telegram-bot" target="_blank" rel="noopener"><span class="projects-row-name">telegram-bot</span><span class="projects-row-desc">Telegram bot</span></a>
-<a class="projects-row" data-org="dotflow" href="https://github.com/dotflow-io/dotflow-mongodb" target="_blank" rel="noopener"><span class="projects-row-name">dotflow-mongodb</span><span class="projects-row-desc">MongoDB Storage</span></a>
 <a class="projects-row" data-org="dotflow" href="https://github.com/dotflow-io/dotflow-server" target="_blank" rel="noopener"><span class="projects-row-name">dotflow-server</span><span class="projects-row-desc">Dotflow Server</span></a>
+
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/stackin-python-sdk" target="_blank" rel="noopener"><span class="projects-row-name">stackin-python-sdk</span><span class="projects-row-desc">Official Python SDK — issue, consult and cancel NF-e and NFS-e</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/stackin-node-sdk" target="_blank" rel="noopener"><span class="projects-row-name">stackin-node-sdk</span><span class="projects-row-desc">Official Node.js/TypeScript SDK — issue, consult and cancel NF-e and NFS-e</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/stackin-go-sdk" target="_blank" rel="noopener"><span class="projects-row-name">stackin-go-sdk</span><span class="projects-row-desc">Official Go SDK — issue, consult and cancel NF-e and NFS-e</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/stackin-php-sdk" target="_blank" rel="noopener"><span class="projects-row-name">stackin-php-sdk</span><span class="projects-row-desc">Official PHP SDK — issue, consult and cancel NF-e and NFS-e</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/n8n-nodes-stackin" target="_blank" rel="noopener"><span class="projects-row-name">n8n-nodes-stackin</span><span class="projects-row-desc">n8n node for NF-e and NFS-e: issue, consult, cancel and download</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/stackin-mcp-plugin" target="_blank" rel="noopener"><span class="projects-row-name">stackin-mcp-plugin</span><span class="projects-row-desc">MCP server for NF-e and NFS-e from Claude, ChatGPT and Gemini</span></a>
+<a class="projects-row" data-org="stackin" href="https://github.com/stackin-io/data-source" target="_blank" rel="noopener"><span class="projects-row-name">data-source</span><span class="projects-row-desc">Open fiscal data for Brazil — versioned mirror of NF-e, NFS-e, CEST and CNAE publications</span></a>
+
+<a class="projects-row" data-org="actionplatform" href="https://github.com/actionplatform/action-platform" target="_blank" rel="noopener"><span class="projects-row-name">action-platform</span><span class="projects-row-desc">Your platform team, as a CLI — scaffold, release and deploy on any stack and cloud</span></a>
+<a class="projects-row" data-org="actionplatform" href="https://github.com/actionplatform/action-platform-mcp" target="_blank" rel="noopener"><span class="projects-row-name">action-platform-mcp</span><span class="projects-row-desc">MCP plugin: skills and marketplace manifests for Claude Code, Codex and Cursor</span></a>
+<a class="projects-row" data-org="actionplatform" href="https://github.com/actionplatform/templates" target="_blank" rel="noopener"><span class="projects-row-name">templates</span><span class="projects-row-desc">Cookiecutter templates for Action Platform projects</span></a>
+<a class="projects-row" data-org="actionplatform" href="https://github.com/actionplatform/website" target="_blank" rel="noopener"><span class="projects-row-name">website</span><span class="projects-row-desc">Action Platform landing page — Next.js static export</span></a>
+<a class="projects-row" data-org="actionplatform" href="https://github.com/actionplatform/images-base" target="_blank" rel="noopener"><span class="projects-row-name">images-base</span><span class="projects-row-desc">Build and runtime base images for every language the templates produce</span></a>
 
 <a class="projects-row" data-org="owline" href="https://github.com/owline-io/owline-scrobbler-extension" target="_blank" rel="noopener"><span class="projects-row-name">owline-scrobbler-extension</span><span class="projects-row-desc">Chrome extension — scrobble from Spotify, YouTube, SoundCloud, Deezer, Tidal and Amazon Music to Owline (MV3)</span></a>
 

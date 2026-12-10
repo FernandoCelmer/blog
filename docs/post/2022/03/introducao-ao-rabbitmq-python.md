@@ -136,7 +136,7 @@ except SystemExit:
 os._exit(0)
 ```
 
-A maior parte deste conteúdo foi retirado do site oficial do RabbitMQ, para ter acesso a tópicos mais complexos acesse [www.rabbitmq.com](www.rabbitmq.com).
+A maior parte deste conteúdo foi retirado do site oficial do RabbitMQ, para ter acesso a tópicos mais complexos acesse [www.rabbitmq.com](https://www.rabbitmq.com).
 
 ---
 
