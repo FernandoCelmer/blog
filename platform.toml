@@ -1,6 +1,6 @@
 [project]
 name = "blog"
-type = "library"
+type = "docs"
 ci = "github"
 language = "python"
 
@@ -11,3 +11,10 @@ repo = "FernandoCelmer/blog"
 [release]
 strategy = "semver"
 changelog = "conventional"
+
+[[deploy.targets]]
+name = "hostinger-ftp"
+kind = "ftp"
+run_by = "github_actions"
+workflow = "python-app-docs.yml"
+observe = true
