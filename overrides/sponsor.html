@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title }} — Fernando Celmer</title>
+    <meta name="description" content="{{ page.meta.description }}">
+    <meta name="author" content="Fernando Celmer">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="canonical" href="https://fernandocelmer.com/blog/sponsor/">
+    <link rel="icon" type="image/x-icon" href="{{ base_url }}/assets/favicon.ico">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fernando Celmer">
+    <meta property="og:title" content="Sponsor — Fernando Celmer">
+    <meta property="og:description" content="Support the open-source projects Fernando Celmer builds and maintains on nights and weekends.">
+    <meta property="og:url" content="https://fernandocelmer.com/blog/sponsor/">
+    <meta property="og:image" content="https://fernandocelmer.com/blog/assets/img/og-cover.png">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Sponsor — Fernando Celmer">
+    <meta name="twitter:description" content="Support the open-source projects Fernando Celmer builds and maintains on nights and weekends.">
+    <meta name="twitter:image" content="https://fernandocelmer.com/blog/assets/img/og-cover.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Fira+Mono:400,700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link rel="stylesheet" href="{{ base_url }}/assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ base_url }}/assets/css/main.min.css">
+    <link rel="stylesheet" href="{{ base_url }}/assets/css/extra.css">
+
+    <style>
+        :root {
+            --text: white;
+            --title: white;
+            --primary: white;
+            --background: black;
+        }
+
+        .sponsor {
+            max-width: 860px;
+            margin: 2rem auto 4rem;
+            text-align: left;
+        }
+
+        .sponsor h1 {
+            margin: 0 0 1rem;
+            font-size: 2.2rem;
+            font-weight: bold;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .sponsor h2 {
+            margin: 3rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid currentColor;
+            font-size: 1.1rem;
+            font-weight: bold;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sponsor p,
+        .sponsor li {
+            line-height: 1.7;
+        }
+
+        .sponsor a {
+            color: inherit;
+            text-decoration: underline;
+        }
+
+        .sponsor a:hover {
+            opacity: 0.7;
+        }
+
+        .sponsor .sponsor-content p > a:only-child[href*="github.com/sponsors"] {
+            color: #fff !important;
+            display: table;
+            margin: 1.5rem auto 0;
+            padding: 0.6rem 1.4rem;
+            border: 2px solid currentColor;
+            font-weight: bold;
+            letter-spacing: 0.06em;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .sponsor .sponsor-content p > a:only-child[href*="github.com/sponsors"]:hover {
+            background-color: #fff !important;
+            color: #000 !important;
+            opacity: 1 !important;
+        }
+
+        .sponsor code {
+            padding: 0.1rem 0.4rem;
+            border: 1px solid rgba(255, 255, 255, 0.35) !important;
+            background: transparent !important;
+            color: inherit !important;
+            font-size: 0.85em;
+        }
+
+        .sponsor h3 {
+            float: left;
+            clear: both;
+            width: 180px;
+            margin: 0;
+            padding: 1.25rem 0;
+            font-size: 1rem;
+            font-weight: bold;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+        }
+
+        .sponsor h3 + ul {
+            margin: 0;
+            padding: 1.25rem 0 1.25rem 200px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            list-style: none;
+        }
+
+        .sponsor h2 + h3 {
+            margin-top: 0;
+        }
+
+        .sponsor h3 + ul li {
+            margin-bottom: 0.6rem;
+            font-size: 0.9rem;
+        }
+
+        .sponsor h3 + ul li:last-child {
+            margin-bottom: 0;
+        }
+
+        .sponsor h2 + ul {
+            padding-left: 1.2rem;
+        }
+
+        .sponsor table {
+            width: 100%;
+            border: 0 !important;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        .sponsor th,
+        .sponsor td {
+            padding: 0.75rem 0.5rem;
+            border: 0 !important;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+            background: transparent !important;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .sponsor th {
+            font-size: 0.75rem;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .sponsor td:first-child {
+            white-space: nowrap;
+        }
+
+        .sponsor h2 {
+            clear: both;
+        }
+
+        @media (max-width: 768px) {
+            .sponsor h3 {
+                float: none;
+                width: auto;
+                padding-bottom: 0;
+            }
+
+            .sponsor h3 + ul {
+                padding-left: 0;
+            }
+        }
+
+    </style>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Sponsor — Fernando Celmer",
+      "url": "https://fernandocelmer.com/blog/sponsor/",
+      "about": {
+        "@type": "Person",
+        "name": "Fernando Celmer",
+        "url": "https://fernandocelmer.com"
+      }
+    }
+    </script>
+
+</head>
+
+<body class="background_initial" id="top">
+    <div class="container py-3">
+        <header>
+            <nav class="navbar navbar-expand-xl">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsMenu"
+                        aria-controls="navbarsMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse flex-column ml-auto" id="navbarsMenu">
+                        <ul class="navbar-nav">
+                            <li class="nav-item" id="component-menu">
+                                <ul class="navbar-nav">
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="/">[Home]</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="/blog">[Blog]</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="/blog/projects/">[Projects]</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="https://www.linkedin.com/in/fernando-celmer/">[About]</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="/blog/post/2023/12/yes-hello/">[Yes Hello]</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-gray text-decoration-none" href="/blog/sponsor/">[Sponsor]</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="sponsor">
+<div class="sponsor-content">
+{{ page.content }}
+</div>
+</main>
+    </div>
+
+    <script src="{{ base_url }}/assets/js/jquery-3.3.1.slim.min.js"></script>
+    <script src="{{ base_url }}/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ base_url }}/assets/js/extra.js"></script>
+<script>
+        document.querySelectorAll('.sponsor-content a[href^="http"]').forEach((a) => {
+            a.target = '_blank';
+            a.rel = 'noopener';
+        });
+    </script>
+
+
+</body>
+
+</html>

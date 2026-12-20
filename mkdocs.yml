@@ -9,6 +9,7 @@ nav:
     - Projects: projects.md
     - About: https://www.linkedin.com/in/fernando-celmer/
     - Yes Hello!: post/2023/12/yes-hello.md
+    - Sponsor: sponsor.md
 
 hooks:
   - hooks.py
