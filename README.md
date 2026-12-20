@@ -42,4 +42,4 @@ The site is served at <http://127.0.0.1:8000/blog/>.
 
 A release cut from `master` publishes a GitHub release, which triggers the `Update Docs` workflow. It runs `mkdocs build` and uploads the site over FTP, using the `FTP_HOST`, `FTP_USERNAME`, `FTP_PASSWORD` and `FTP_PATH` repository secrets.
 
-The deploy is declared in `platform.toml` as an observed `github_actions` target, so [Action Platform](https://cloud.actionplatform.io/) records each run as a deployment.
+The deploy is declared in `platform.toml` as an observed `github_actions` target, so Action Platform records each run as a deployment.
