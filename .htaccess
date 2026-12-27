@@ -14,7 +14,7 @@ AddType "text/markdown; charset=utf-8" .md
 
 <IfModule mod_headers.c>
     <FilesMatch "^index\.(html|md)$">
-        Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+        Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </index.md>; rel="alternate"; type="text/markdown"'
         Header append Vary "Accept"
     </FilesMatch>
 </IfModule>
