@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fernandocelmer.com/blog/sitemap.xml
+Content-Signal: search=yes, ai-input=no, ai-train=no
+
+Sitemap: https://fernandocelmer.com/sitemap.xml
