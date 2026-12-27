@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.16.0 — 2026-12-27
+
+### Features
+- make site agent-ready (#29)
+
+### Chores
+- **platform:** set docs type and declare FTP deploy target (#12)
+
 ## v1.15.0 — 2026-12-20
 
 ### Features
