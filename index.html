@@ -137,23 +137,72 @@
             0%, 100% { transform: scaleY(0.25); }
             50% { transform: scaleY(1); }
         }
+
+        .site-footer {
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            letter-spacing: 0.04em;
+        }
+
+        .site-footer a {
+            margin: 0 0.5rem;
+            color: inherit;
+            text-decoration: none;
+            opacity: 0.7;
+        }
+
+        .site-footer a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
     </style>
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Fernando Celmer",
-      "url": "https://fernandocelmer.com",
-      "jobTitle": "Software Engineer",
-      "email": "mailto:email@fernandocelmer.com",
-      "sameAs": [
-        "https://www.linkedin.com/in/fernando-celmer/",
-        "https://github.com/FernandoCelmer",
-        "https://pypi.org/user/fernandocelmer/",
-        "https://medium.com/@fernandocelmer",
-        "https://soundcloud.com/fernandocelmer",
-        "https://www.last.fm/user/FernandoCelmer"
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://fernandocelmer.com/#person",
+          "name": "Fernando Celmer",
+          "url": "https://fernandocelmer.com",
+          "jobTitle": "Software Engineer",
+          "email": "mailto:email@fernandocelmer.com",
+          "knowsAbout": ["Python", "Backend engineering", "APIs", "Artificial intelligence", "Open source"],
+          "sameAs": [
+            "https://www.linkedin.com/in/fernando-celmer/",
+            "https://github.com/FernandoCelmer",
+            "https://pypi.org/user/fernandocelmer/",
+            "https://medium.com/@fernandocelmer",
+            "https://soundcloud.com/fernandocelmer",
+            "https://www.last.fm/user/FernandoCelmer"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://fernandocelmer.com/#website",
+          "name": "Fernando Celmer",
+          "url": "https://fernandocelmer.com/",
+          "inLanguage": ["pt-BR", "en"],
+          "publisher": { "@id": "https://fernandocelmer.com/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://fernandocelmer.com/#profile",
+          "url": "https://fernandocelmer.com/",
+          "name": "Fernando Celmer",
+          "isPartOf": { "@id": "https://fernandocelmer.com/#website" },
+          "mainEntity": { "@id": "https://fernandocelmer.com/#person" }
+        },
+        {
+          "@type": "Blog",
+          "@id": "https://fernandocelmer.com/blog/#blog",
+          "name": "Fernando Celmer's blog",
+          "description": "Notes on Python, Docker, RabbitMQ, AWS and backend engineering.",
+          "url": "https://fernandocelmer.com/blog/",
+          "inLanguage": "en",
+          "author": { "@id": "https://fernandocelmer.com/#person" }
+        }
       ]
     }
     </script>
@@ -245,13 +294,96 @@
                 <img src="blog/assets/img/icons/icon-amazon.png" alt="Wishlist Amazon de Fernando Celmer" class="home-icon" width="32" height="32" loading="lazy">
             </a>
 
-
+            <nav class="site-footer" aria-label="Footer">
+                <a href="https://www.linkedin.com/in/fernando-celmer/" rel="noopener me">About</a>
+                <a href="mailto:email@fernandocelmer.com">Contact</a>
+                <a href="/blog/projects/">Projects</a>
+                <a href="/blog/sponsor/">Sponsor</a>
+                <a href="/llms.txt">llms.txt</a>
+                <a href="/sitemap.xml">Sitemap</a>
+            </nav>
         </main>
     </div>
 
     <script src="blog/assets/js/jquery-3.3.1.slim.min.js"></script>
     <script src="blog/assets/js/bootstrap.bundle.min.js"></script>
     <script src="blog/assets/js/extra.js"></script>
+    <script>
+(function () {
+    const modelContext = navigator.modelContext;
+    if (!modelContext || typeof modelContext.registerTool !== 'function') return;
+
+    const pages = {
+        home: { url: '/', about: 'Home: who I am, contact and links' },
+        blog: { url: '/blog/', about: 'Blog: notes on Python, Docker, RabbitMQ, AWS and backend engineering' },
+        projects: { url: '/blog/projects/', about: 'Open-source projects by organization' },
+        sponsor: { url: '/blog/sponsor/', about: 'Sponsor the open-source work' },
+        'yes-hello': { url: '/blog/post/2023/12/yes-hello/', about: 'The Yes Hello! project' }
+    };
+
+    const profile = {
+        name: 'Fernando Celmer',
+        role: 'Software Engineer',
+        location: 'Florianopolis, Brazil',
+        email: 'email@fernandocelmer.com',
+        links: {
+            github: 'https://github.com/FernandoCelmer',
+            linkedin: 'https://www.linkedin.com/in/fernando-celmer/',
+            pypi: 'https://pypi.org/user/fernandocelmer/',
+            medium: 'https://medium.com/@fernandocelmer'
+        }
+    };
+
+    function text(value) {
+        return { content: [{ type: 'text', text: JSON.stringify(value) }] };
+    }
+
+    const tools = [
+        {
+            name: 'list_pages',
+            description: 'List the main pages of fernandocelmer.com with their address and what each one is about.',
+            inputSchema: { type: 'object', properties: {} },
+            execute: async () => text(Object.entries(pages).map(([name, page]) => ({
+                name,
+                url: location.origin + page.url,
+                about: page.about
+            })))
+        },
+        {
+            name: 'open_page',
+            description: 'Open one of the main pages of fernandocelmer.com in the browser.',
+            inputSchema: {
+                type: 'object',
+                properties: {
+                    page: { type: 'string', enum: Object.keys(pages), description: 'Name of the page to open' }
+                },
+                required: ['page']
+            },
+            execute: async ({ page }) => {
+                const target = pages[page];
+                if (!target) return text({ error: 'unknown page', pages: Object.keys(pages) });
+
+                window.location.href = target.url;
+                return text({ opened: location.origin + target.url });
+            }
+        },
+        {
+            name: 'get_profile',
+            description: 'Get the name, role, contact email and profile links of the site owner.',
+            inputSchema: { type: 'object', properties: {} },
+            execute: async () => text(profile)
+        }
+    ];
+
+    tools.forEach((tool) => {
+        try {
+            modelContext.registerTool(tool);
+        } catch (error) {
+            console.warn('WebMCP tool not registered:', tool.name, error);
+        }
+    });
+})();
+    </script>
     <script>
 (function () {
     const KEY = 'site-muted';

@@ -1,0 +1,24 @@
+# Fernando Celmer
+
+> Software engineer in Florianópolis, Brazil, working with Python, backend, APIs and AI. Open-source maintainer since 2018 (Owline, Action Platform, Dotflow, LinuxProfile). This is a personal site and blog.
+
+## Pages
+
+- [Home](https://fernandocelmer.com/): who I am, contact and links
+- [Blog](https://fernandocelmer.com/blog/): notes on Python, Docker, RabbitMQ, AWS and backend engineering
+- [Projects](https://fernandocelmer.com/blog/projects/): open-source projects by organization
+- [Sponsor](https://fernandocelmer.com/blog/sponsor/): what sponsorship keeps running and how to support it
+- [Yes Hello](https://fernandocelmer.com/blog/post/2023/12/yes-hello/): the Yes Hello! project
+
+## Elsewhere
+
+- [GitHub](https://github.com/FernandoCelmer): source code of every project
+- [LinkedIn](https://www.linkedin.com/in/fernando-celmer/): professional profile
+- [PyPI](https://pypi.org/user/fernandocelmer/): published Python packages
+- [Medium](https://medium.com/@fernandocelmer): articles
+
+## Optional
+
+- [Sitemap](https://fernandocelmer.com/sitemap.xml): every page of the site
+- [Home as Markdown](https://fernandocelmer.com/index.md): the home page in Markdown
+- Contact: email@fernandocelmer.com
