@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.16.1 — 2026-12-27
+
+### Bug Fixes
+- **htaccess:** quote Link header values so no backslashes are served (#34)
+
 ## v1.16.0 — 2026-12-27
 
 ### Features
