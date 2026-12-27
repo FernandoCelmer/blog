@@ -8,7 +8,15 @@ on:
 jobs:
   code-quality:
     runs-on: ubuntu-latest
+    env:
+      AP_TYPE: docs
     steps:
       - uses: actions/checkout@v5
       - uses: actionplatform/ci-github/setup@v1
+        with:
+          language: python
       - uses: actionplatform/ci-github/check@v1
+        with:
+          language: python
+        env:
+          AP_TYPE: docs
